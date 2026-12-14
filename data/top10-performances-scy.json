@@ -10592,6 +10592,24 @@
     "50 Free": [
      {
       "rank": 1,
+      "time": "24.52",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 2,
+      "time": "24.85",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 3,
       "time": "25.07",
       "first": "Gentry",
       "last": "Witmer",
@@ -10600,7 +10618,7 @@
       "date": "2025-12-13"
      },
      {
-      "rank": 2,
+      "rank": 4,
       "time": "25.23",
       "first": "Gentry",
       "last": "Witmer",
@@ -10609,7 +10627,7 @@
       "date": "2026-02-28"
      },
      {
-      "rank": 3,
+      "rank": 5,
       "time": "25.27",
       "first": "Gentry",
       "last": "Witmer",
@@ -10618,7 +10636,7 @@
       "date": "2026-10-30"
      },
      {
-      "rank": 4,
+      "rank": 6,
       "time": "25.39",
       "first": "Keener",
       "last": "Witmer",
@@ -10627,7 +10645,7 @@
       "date": "2021-03-13"
      },
      {
-      "rank": 5,
+      "rank": 7,
       "time": "25.40",
       "first": "Gentry",
       "last": "Witmer",
@@ -10636,7 +10654,7 @@
       "date": "2025-12-13"
      },
      {
-      "rank": 6,
+      "rank": 8,
       "time": "25.50",
       "first": "Violet",
       "last": "Derry",
@@ -10645,7 +10663,7 @@
       "date": "2023-12-16"
      },
      {
-      "rank": 7,
+      "rank": 9,
       "time": "25.70",
       "first": "Violet",
       "last": "Derry",
@@ -10654,31 +10672,13 @@
       "date": "2023-12-16"
      },
      {
-      "rank": 8,
+      "rank": 10,
       "time": "25.70",
       "first": "Lila",
       "last": "Paukovich",
       "age": 13,
       "meet": "2025 NC SC Senior Championships",
       "date": "2025-02-22"
-     },
-     {
-      "rank": 9,
-      "time": "25.71",
-      "first": "Keener",
-      "last": "Witmer",
-      "age": 14,
-      "meet": "2020 NC TAC Halloween Bash",
-      "date": "2020-11-01"
-     },
-     {
-      "rank": 10,
-      "time": "25.74",
-      "first": "Keener",
-      "last": "Witmer",
-      "age": 14,
-      "meet": "2021 NC TAC SC AG Champs",
-      "date": "2021-02-27"
      }
     ],
     "50 Back": [
@@ -10960,6 +10960,24 @@
     "100 Free": [
      {
       "rank": 1,
+      "time": "53.51",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-13"
+     },
+     {
+      "rank": 2,
+      "time": "53.69",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-13"
+     },
+     {
+      "rank": 3,
       "time": "53.84",
       "first": "Gentry",
       "last": "Witmer",
@@ -10968,7 +10986,7 @@
       "date": "2026-03-01"
      },
      {
-      "rank": 2,
+      "rank": 4,
       "time": "54.36",
       "first": "Gentry",
       "last": "Witmer",
@@ -10977,7 +10995,7 @@
       "date": "2026-03-01"
      },
      {
-      "rank": 3,
+      "rank": 5,
       "time": "55.14",
       "first": "Gentry",
       "last": "Witmer",
@@ -10986,7 +11004,7 @@
       "date": "2025-12-14"
      },
      {
-      "rank": 4,
+      "rank": 6,
       "time": "55.37",
       "first": "Gentry",
       "last": "Witmer",
@@ -10995,7 +11013,7 @@
       "date": "2025-12-14"
      },
      {
-      "rank": 5,
+      "rank": 7,
       "time": "55.72",
       "first": "Violet",
       "last": "Derry",
@@ -11004,7 +11022,7 @@
       "date": "2023-03-26"
      },
      {
-      "rank": 6,
+      "rank": 8,
       "time": "55.76",
       "first": "Keener",
       "last": "Witmer",
@@ -11013,7 +11031,7 @@
       "date": "2021-02-13"
      },
      {
-      "rank": 7,
+      "rank": 9,
       "time": "55.90",
       "first": "Keener",
       "last": "Witmer",
@@ -11022,31 +11040,13 @@
       "date": "2021-02-26"
      },
      {
-      "rank": 8,
+      "rank": 10,
       "time": "56.00",
       "first": "Lila",
       "last": "Paukovich",
       "age": 13,
       "meet": "2025 NC WOW v NSEA Last Chance Dual",
       "date": "2025-02-01"
-     },
-     {
-      "rank": 9,
-      "time": "56.06",
-      "first": "Gentry",
-      "last": "Witmer",
-      "age": 14,
-      "meet": "2026 NC WOW Summer Spectacular",
-      "date": "2026-07-25"
-     },
-     {
-      "rank": 10,
-      "time": "56.09",
-      "first": "Keener",
-      "last": "Witmer",
-      "age": 14,
-      "meet": "2021 NC TAC ESSZ SC AG Sectional",
-      "date": "2021-03-12"
      }
     ],
     "100 Back": [
@@ -11057,7 +11057,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 2,
@@ -11066,7 +11066,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 3,
@@ -11149,7 +11149,7 @@
       "last": "Blair",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 2,
@@ -11158,7 +11158,7 @@
       "last": "Blair",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 3,
@@ -11236,6 +11236,24 @@
     "100 Fly": [
      {
       "rank": 1,
+      "time": "58.00",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 2,
+      "time": "58.80",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 3,
       "time": "59.88",
       "first": "Gentry",
       "last": "Witmer",
@@ -11244,7 +11262,7 @@
       "date": "2026-02-27"
      },
      {
-      "rank": 2,
+      "rank": 4,
       "time": "1:00.16",
       "first": "Gentry",
       "last": "Witmer",
@@ -11253,7 +11271,7 @@
       "date": "2026-01-24"
      },
      {
-      "rank": 3,
+      "rank": 5,
       "time": "1:00.43",
       "first": "Violet",
       "last": "Derry",
@@ -11262,7 +11280,7 @@
       "date": "2023-03-17"
      },
      {
-      "rank": 4,
+      "rank": 6,
       "time": "1:00.67",
       "first": "Violet",
       "last": "Derry",
@@ -11271,7 +11289,7 @@
       "date": "2023-02-17"
      },
      {
-      "rank": 5,
+      "rank": 7,
       "time": "1:00.74",
       "first": "Abby",
       "last": "Forbes",
@@ -11280,7 +11298,7 @@
       "date": "2021-02-06"
      },
      {
-      "rank": 6,
+      "rank": 8,
       "time": "1:01.12",
       "first": "Gentry",
       "last": "Witmer",
@@ -11289,7 +11307,7 @@
       "date": "2025-10-25"
      },
      {
-      "rank": 7,
+      "rank": 9,
       "time": "1:01.35",
       "first": "Abby",
       "last": "Forbes",
@@ -11298,31 +11316,13 @@
       "date": "2020-02-14"
      },
      {
-      "rank": 8,
+      "rank": 10,
       "time": "1:01.36",
       "first": "Abby",
       "last": "Forbes",
       "age": 14,
       "meet": "2021 NC QCD Diversity Invite",
       "date": "2021-10-09"
-     },
-     {
-      "rank": 9,
-      "time": "1:01.57",
-      "first": "Abby",
-      "last": "Forbes",
-      "age": 14,
-      "meet": "2021 NC OBS NCHSAA 3A State Champs",
-      "date": "2021-02-10"
-     },
-     {
-      "rank": 10,
-      "time": "1:01.64",
-      "first": "Abby",
-      "last": "Forbes",
-      "age": 13,
-      "meet": "2020 NC TAC TITANS Challenge",
-      "date": "2020-08-15"
      }
     ],
     "100 IM": [
@@ -11425,7 +11425,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-15"
+      "date": "2026-11-13"
      },
      {
       "rank": 2,
@@ -11517,7 +11517,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-15"
+      "date": "2026-11-13"
      },
      {
       "rank": 2,
@@ -11793,7 +11793,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 2,
@@ -11880,6 +11880,15 @@
     "400 IM": [
      {
       "rank": 1,
+      "time": "4:43.91",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-11"
+     },
+     {
+      "rank": 2,
       "time": "4:49.58",
       "first": "Abby",
       "last": "Forbes",
@@ -11888,7 +11897,7 @@
       "date": "2021-02-13"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "time": "4:50.37",
       "first": "Abby",
       "last": "Forbes",
@@ -11897,7 +11906,7 @@
       "date": "2021-02-26"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "time": "4:51.66",
       "first": "Gentry",
       "last": "Witmer",
@@ -11906,7 +11915,7 @@
       "date": "2025-12-12"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "time": "4:51.83",
       "first": "Abby",
       "last": "Forbes",
@@ -11915,7 +11924,7 @@
       "date": "2021-01-29"
      },
      {
-      "rank": 5,
+      "rank": 6,
       "time": "4:57.81",
       "first": "Abby",
       "last": "Forbes",
@@ -11924,7 +11933,7 @@
       "date": "2020-12-11"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "time": "5:01.20",
       "first": "Abby",
       "last": "Forbes",
@@ -11933,7 +11942,7 @@
       "date": "2020-12-11"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "time": "5:01.36",
       "first": "Violet",
       "last": "Derry",
@@ -11942,7 +11951,7 @@
       "date": "2023-01-14"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "time": "5:02.39",
       "first": "Abby",
       "last": "Forbes",
@@ -11951,22 +11960,13 @@
       "date": "2020-08-14"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "time": "5:02.75",
       "first": "Violet",
       "last": "Derry",
       "age": 13,
       "meet": "2022 NC STAR Tarheel States",
       "date": "2022-03-18"
-     },
-     {
-      "rank": 10,
-      "time": "5:05.19",
-      "first": "Violet",
-      "last": "Derry",
-      "age": 14,
-      "meet": "2024 NC BAC Battle at the Beach",
-      "date": "2024-01-13"
      }
     ],
     "500 Free": [
@@ -14740,21 +14740,21 @@
      },
      {
       "rank": 9,
+      "time": "2:20.07",
+      "first": "Lila",
+      "last": "Paukovich",
+      "age": 15,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 10,
       "time": "2:20.25",
       "first": "Violet",
       "last": "Derry",
       "age": 15,
       "meet": "2025 NC BAC Battle at the Beach",
       "date": "2025-01-12"
-     },
-     {
-      "rank": 10,
-      "time": "2:20.83",
-      "first": "Sophie",
-      "last": "Wert",
-      "age": 15,
-      "meet": "2024 NC STAR Tar Heel States",
-      "date": "2024-03-16"
      }
     ],
     "200 Breast": [
@@ -16901,7 +16901,7 @@
       "last": "Ventura",
       "age": 15,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-15"
+      "date": "2026-11-13"
      },
      {
       "rank": 5,
@@ -17021,21 +17021,21 @@
      },
      {
       "rank": 9,
+      "time": "24.88",
+      "first": "Violet",
+      "last": "Derry",
+      "age": 17,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 10,
       "time": "24.89",
       "first": "Violet",
       "last": "Derry",
       "age": 17,
       "meet": "2026 NC STAR Tarheel States",
       "date": "2026-03-21"
-     },
-     {
-      "rank": 10,
-      "time": "24.90",
-      "first": "Liza",
-      "last": "Murtagh",
-      "age": 17,
-      "meet": "2021 NC TAC Polar Plunge",
-      "date": "2021-01-15"
      }
     ],
     "50 Back": [
@@ -19038,7 +19038,7 @@
       "last": "Petroff",
       "age": 17,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 7,
@@ -19047,7 +19047,7 @@
       "last": "Petroff",
       "age": 17,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 8,
@@ -20302,6 +20302,15 @@
     "50 Free": [
      {
       "rank": 1,
+      "time": "24.52",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 2,
       "time": "24.58",
       "first": "Sophie",
       "last": "Wert",
@@ -20310,7 +20319,7 @@
       "date": "2026-02-21"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "time": "24.59",
       "first": "Liza",
       "last": "Murtagh",
@@ -20319,7 +20328,7 @@
       "date": "2021-03-26"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "time": "24.61",
       "first": "Violet",
       "last": "Derry",
@@ -20328,7 +20337,7 @@
       "date": "2025-03-15"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "time": "24.68",
       "first": "Liza",
       "last": "Murtagh",
@@ -20337,17 +20346,8 @@
       "date": "2021-01-30"
      },
      {
-      "rank": 5,
-      "time": "24.71",
-      "first": "Violet",
-      "last": "Derry",
-      "age": 16,
-      "meet": "2025 NC STAR Triad Tropic",
-      "date": "2025-12-13"
-     },
-     {
       "rank": 6,
-      "time": "24.75",
+      "time": "24.71",
       "first": "Violet",
       "last": "Derry",
       "age": 16,
@@ -20359,12 +20359,21 @@
       "time": "24.75",
       "first": "Violet",
       "last": "Derry",
+      "age": 16,
+      "meet": "2025 NC STAR Triad Tropic",
+      "date": "2025-12-13"
+     },
+     {
+      "rank": 8,
+      "time": "24.75",
+      "first": "Violet",
+      "last": "Derry",
       "age": 17,
       "meet": "2026 7A State NCHSAA Championships v2",
       "date": "2026-02-11"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "time": "24.76r",
       "first": "Keener",
       "last": "Witmer",
@@ -20373,22 +20382,13 @@
       "date": "2023-02-10"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "time": "24.81r",
       "first": "Keener",
       "last": "Witmer",
       "age": 17,
       "meet": "2024 NC 4A NCHSAA High School State Championships",
       "date": "2024-02-10"
-     },
-     {
-      "rank": 10,
-      "time": "24.82",
-      "first": "Sophie",
-      "last": "Wert",
-      "age": 17,
-      "meet": "2025 NC STAR Triad Tropic",
-      "date": "2025-12-13"
      }
     ],
     "50 Back": [
@@ -20724,6 +20724,24 @@
      },
      {
       "rank": 7,
+      "time": "53.51",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-13"
+     },
+     {
+      "rank": 8,
+      "time": "53.69",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-13"
+     },
+     {
+      "rank": 9,
       "time": "53.81",
       "first": "Keener",
       "last": "Witmer",
@@ -20732,31 +20750,13 @@
       "date": "2024-02-25"
      },
      {
-      "rank": 8,
+      "rank": 10,
       "time": "53.84",
       "first": "Gentry",
       "last": "Witmer",
       "age": 13,
       "meet": "2026 NC NCS SC Age Group Championships",
       "date": "2026-03-01"
-     },
-     {
-      "rank": 9,
-      "time": "53.98r",
-      "first": "Madi",
-      "last": "Joy",
-      "age": 17,
-      "meet": "2023 NC STAR Triad Tropic",
-      "date": "2023-12-15"
-     },
-     {
-      "rank": 10,
-      "time": "54.08",
-      "first": "Liza",
-      "last": "Murtagh",
-      "age": 17,
-      "meet": "2021 NC BAC SPRING BREAK CHAMPS",
-      "date": "2021-03-27"
      }
     ],
     "100 Back": [
@@ -20964,6 +20964,15 @@
      },
      {
       "rank": 3,
+      "time": "58.00",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
+     },
+     {
+      "rank": 4,
       "time": "58.32",
       "first": "Madi",
       "last": "Joy",
@@ -20972,7 +20981,7 @@
       "date": "2024-02-10"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "time": "58.43",
       "first": "Madi",
       "last": "Joy",
@@ -20981,7 +20990,7 @@
       "date": "2022-03-11"
      },
      {
-      "rank": 5,
+      "rank": 6,
       "time": "58.45",
       "first": "Abby",
       "last": "Forbes",
@@ -20990,7 +20999,7 @@
       "date": "2023-03-10"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "time": "58.65",
       "first": "Madi",
       "last": "Joy",
@@ -20999,7 +21008,7 @@
       "date": "2023-03-10"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "time": "58.74",
       "first": "Abby",
       "last": "Forbes",
@@ -21008,7 +21017,7 @@
       "date": "2023-02-04"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "time": "58.79",
       "first": "Madi",
       "last": "Joy",
@@ -21017,22 +21026,13 @@
       "date": "2022-11-13"
      },
      {
-      "rank": 9,
-      "time": "58.86",
-      "first": "Madi",
-      "last": "Joy",
-      "age": 16,
-      "meet": "2023 NC NCHSAA  4A East Regionals",
-      "date": "2023-02-04"
-     },
-     {
       "rank": 10,
-      "time": "58.99",
-      "first": "Madi",
-      "last": "Joy",
-      "age": 16,
-      "meet": "2022 NC WOW Thanksgiving Throwdown",
-      "date": "2022-11-13"
+      "time": "58.80",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-12"
      }
     ],
     "100 IM": [
@@ -21180,7 +21180,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-15"
+      "date": "2026-11-13"
      },
      {
       "rank": 7,
@@ -21281,7 +21281,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-15"
+      "date": "2026-11-13"
      },
      {
       "rank": 8,
@@ -21566,7 +21566,7 @@
       "last": "Witmer",
       "age": 14,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 9,
@@ -21644,6 +21644,15 @@
      },
      {
       "rank": 7,
+      "time": "4:43.91",
+      "first": "Gentry",
+      "last": "Witmer",
+      "age": 14,
+      "meet": "2026 NC STAR Triad Tropic",
+      "date": "2026-12-11"
+     },
+     {
+      "rank": 8,
       "time": "4:48.14",
       "first": "Taylor",
       "last": "Crane",
@@ -21652,7 +21661,7 @@
       "date": "2021-02-25"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "time": "4:49.58",
       "first": "Abby",
       "last": "Forbes",
@@ -21661,22 +21670,13 @@
       "date": "2021-02-13"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "time": "4:50.37",
       "first": "Abby",
       "last": "Forbes",
       "age": 14,
       "meet": "2021 NC TAC SC AG Champs",
       "date": "2021-02-26"
-     },
-     {
-      "rank": 10,
-      "time": "4:51.22",
-      "first": "Taylor",
-      "last": "Crane",
-      "age": 12,
-      "meet": "2021 NC BAC Battle at the Beach",
-      "date": "2021-01-29"
      }
     ],
     "500 Free": [
@@ -22939,7 +22939,7 @@
       "last": "Petroff",
       "age": 17,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 8,
@@ -22957,7 +22957,7 @@
       "last": "Petroff",
       "age": 17,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-14"
+      "date": "2026-11-13"
      },
      {
       "rank": 10,
@@ -23877,7 +23877,7 @@
       "last": "Ventura",
       "age": 15,
       "meet": "2026 SC GAME Thanksgiving Turkey Invite",
-      "date": "2026-11-15"
+      "date": "2026-11-13"
      },
      {
       "rank": 10,

@@ -630,24 +630,24 @@
      "events": [
       {
        "event": "50 Free",
-       "time": "25.07",
-       "date": "2025-12-13",
+       "time": "24.52",
+       "date": "2026-12-12",
        "holder": "Gentry Witmer",
-       "meet": "2025 NC STAR Triad Tropic",
+       "meet": "2026 NC STAR Triad Tropic",
        "noRecord": false
       },
       {
        "event": "100 Free",
-       "time": "53.84",
-       "date": "2026-03-01",
+       "time": "53.51",
+       "date": "2026-12-13",
        "holder": "Gentry Witmer",
-       "meet": "2026 NC NCS SC Age Group Championships",
+       "meet": "2026 NC STAR Triad Tropic",
        "noRecord": false
       },
       {
        "event": "200 Free",
        "time": "1:57.74",
-       "date": "2026-11-15",
+       "date": "2026-11-13",
        "holder": "Gentry Witmer",
        "meet": "2026 SC GAME Thanksgiving Turkey Invite",
        "noRecord": false
@@ -687,7 +687,7 @@
       {
        "event": "100 Back",
        "time": "59.32",
-       "date": "2026-11-14",
+       "date": "2026-11-13",
        "holder": "Gentry Witmer",
        "meet": "2026 SC GAME Thanksgiving Turkey Invite",
        "noRecord": false
@@ -695,7 +695,7 @@
       {
        "event": "200 Back",
        "time": "2:10.03",
-       "date": "2026-11-15",
+       "date": "2026-11-13",
        "holder": "Gentry Witmer",
        "meet": "2026 SC GAME Thanksgiving Turkey Invite",
        "noRecord": false
@@ -711,7 +711,7 @@
       {
        "event": "100 Breast",
        "time": "1:10.16",
-       "date": "2026-11-14",
+       "date": "2026-11-13",
        "holder": "Abigail Blair",
        "meet": "2026 SC GAME Thanksgiving Turkey Invite",
        "noRecord": false
@@ -734,10 +734,10 @@
       },
       {
        "event": "100 Fly",
-       "time": "59.88",
-       "date": "2026-02-27",
+       "time": "58.00",
+       "date": "2026-12-12",
        "holder": "Gentry Witmer",
-       "meet": "2026 NC NCS SC Age Group Championships",
+       "meet": "2026 NC STAR Triad Tropic",
        "noRecord": false
       },
       {
@@ -759,17 +759,17 @@
       {
        "event": "200 IM",
        "time": "2:12.20",
-       "date": "2026-11-14",
+       "date": "2026-11-13",
        "holder": "Gentry Witmer",
        "meet": "2026 SC GAME Thanksgiving Turkey Invite",
        "noRecord": false
       },
       {
        "event": "400 IM",
-       "time": "4:49.58",
-       "date": "2021-02-13",
-       "holder": "Abby Forbes",
-       "meet": "2021 NC BAC CUPID QUALIFIER",
+       "time": "4:43.91",
+       "date": "2026-12-11",
+       "holder": "Gentry Witmer",
+       "meet": "2026 NC STAR Triad Tropic",
        "noRecord": false
       }
      ]
@@ -1077,10 +1077,10 @@
      "events": [
       {
        "event": "50 Free",
-       "time": "24.58",
-       "date": "2026-02-21",
-       "holder": "Sophie Wert",
-       "meet": "2026 NC NCS SC Senior Championships",
+       "time": "24.52",
+       "date": "2026-12-12",
+       "holder": "Gentry Witmer",
+       "meet": "2026 NC STAR Triad Tropic",
        "noRecord": false
       },
       {
